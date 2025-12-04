@@ -1,0 +1,78 @@
+{
+  "accounts": [
+    {
+      "id": "ACC001",
+      "name": "Cheking Account",
+      "number": "****1234",
+      "balance": 1.6499999999999968
+    },
+    {
+      "id": "ACC002",
+      "name": "Saving Account",
+      "number": "****5678",
+      "balance": 3931.459999999999
+    },
+    {
+      "id": "ACC003",
+      "name": "Bussines Account",
+      "number": "****9012",
+      "balance": 2566.8899999999994
+    }
+  ],
+  "transfers": [
+    {
+      "id": "eaa8",
+      "from": "ACC001",
+      "to": "ACC002",
+      "amount": 0.22,
+      "description": "22",
+      "date": "2025-12-01T17:17:46.365Z",
+      "status": "completed"
+    },
+    {
+      "id": "5c8b",
+      "from": "ACC001",
+      "to": "ACC003",
+      "amount": 2.22,
+      "description": "teste",
+      "date": "2025-12-01T17:40:12.986Z",
+      "status": "completed"
+    },
+    {
+      "id": "269a",
+      "from": "ACC001",
+      "to": "ACC002",
+      "amount": 0.01,
+      "description": "eeeerstrs",
+      "date": "2025-12-01T17:40:34.844Z",
+      "status": "completed"
+    },
+    {
+      "id": "e33d",
+      "from": "ACC001",
+      "to": "ACC002",
+      "amount": 0.11,
+      "description": "111",
+      "date": "2025-12-01T17:50:42.846Z",
+      "status": "completed"
+    },
+    {
+      "id": "0b73",
+      "from": "ACC001",
+      "to": "ACC003",
+      "amount": 2.23,
+      "description": "2223333",
+      "date": "2025-12-01T17:52:07.642Z",
+      "status": "completed"
+    },
+    {
+      "id": "83e8",
+      "from": "ACC001",
+      "to": "ACC003",
+      "amount": 2.22,
+      "description": "222",
+      "date": "2025-12-02T15:22:33.260Z",
+      "status": "completed"
+    }
+  ]
+}

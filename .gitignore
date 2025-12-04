@@ -1,0 +1,29 @@
+# Node modules
+node_modules/
+
+#JSON Server files
+*.log
+
+# Environment / config
+.Environment.env.local
+.env.*.local
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Dependencies cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temp files
+*.Temp
+*.cache
+*.swp
+*.swo
+
+# VSCode
+.vscode/
+
+# Dist output 
+dist/

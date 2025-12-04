@@ -1,0 +1,27 @@
+<div class="step-content">
+  <h2>Confirm Transfer</h2>
+  <div class="transfer-details">
+    <h3>Transfer Details:</h3>
+    <p>
+      <strong>
+        From:
+      </strong>
+      {{formData.fromAccount.name}} - {{formData.fromAccount.number}}
+    </p>
+     <p>
+      <strong>
+        To:
+      </strong>
+      {{formData.toAccount.name}} - {{formData.toAccount.number}}
+    </p>
+    <p><strong>Value:</strong> $ {{formData.amount}}</p>
+    <p><strong>Description:</strong> {{formData.description || 'None'}}</p>
+    <p><strong>Date:</strong> {{today | date: 'dd/MM/yyyy HH:mm'}}</p>
+  </div>
+
+  <div class="buttons-group"> 
+    <button type="button" class="btn-secondary" ng-click="goBack()">Edit</button>
+    <button type="button" class="btn-primary" ng-click="confirmTransfer()" ng-disabled="loading">{{loading ? 'Processing...' : 'Confirm Transfer'}}</button>
+  </div>
+
+</div>
